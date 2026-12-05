@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "rats:plastic_waste"
+  },
+  "result": "rats:raw_plastic"
+}

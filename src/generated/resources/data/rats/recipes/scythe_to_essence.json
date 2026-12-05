@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "rats:plague_scythe"
+    }
+  ],
+  "result": {
+    "count": 5,
+    "item": "rats:plague_essence"
+  }
+}

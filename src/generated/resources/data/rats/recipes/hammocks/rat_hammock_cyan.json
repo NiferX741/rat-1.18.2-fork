@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": {
+      "tag": "forge:cheeses"
+    },
+    "S": {
+      "tag": "forge:string"
+    },
+    "W": {
+      "item": "minecraft:cyan_wool"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "WWW"
+  ],
+  "result": {
+    "item": "rats:rat_hammock_cyan"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[40,)"
+license = "GNU LESSER GENERAL PUBLIC LICENSE"
+issueTrackerURL = "https://github.com/Alex-the-666/Rats/issues"
+
+[[mods]]
+modId = "rats"
+version = "${file.jarVersion}"
+displayName = "Rats"
+itemIcon = "rats:cheese"
+displayURL = "https://www.curseforge.com/minecraft/mc-mods/rats"
+logoFile = "rats_logo.png"
+authors = "Alexthe666, GizmoTheMoonPig"
+description = '''What are we going to do today Pinky?'''
+
+# order forge to load before us so we can properly replace the milk texture
+[[dependencies.rats]]
+modId = "forge"
+mandatory = true
+versionRange = "[40.3.0,)"
+ordering = "BEFORE"
+side = "BOTH"
+
+[[dependencies.rats]]
+modId = "citadel"
+mandatory = true
+versionRange = "[1.11,1.12)"
+ordering = "AFTER"
+side = "BOTH"
+
+[modproperties.twilightforest]
+configuredBackground="rats:textures/block/marbled_cheese.png"

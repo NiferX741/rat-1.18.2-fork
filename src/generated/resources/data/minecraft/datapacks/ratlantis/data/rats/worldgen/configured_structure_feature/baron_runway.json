@@ -1,0 +1,10 @@
+{
+  "type": "rats:baron_runway",
+  "config": {
+    "start_pool": "rats:baron_runway",
+    "size": 1
+  },
+  "biomes": "#rats:has_structure/baron_runway",
+  "adapt_noise": true,
+  "spawn_overrides": {}
+}

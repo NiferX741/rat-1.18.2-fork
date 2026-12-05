@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:bread"
+    },
+    "R": {
+      "item": "rats:cooked_rat"
+    }
+  },
+  "pattern": [
+    "B",
+    "R",
+    "B"
+  ],
+  "result": {
+    "item": "rats:rat_burger"
+  },
+  "show_notification": true
+}

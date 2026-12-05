@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": {
+      "item": "minecraft:diamond_boots"
+    },
+    "I": {
+      "item": "rats:oratchalcum_ingot"
+    },
+    "W": {
+      "item": "rats:dutchrat_wheel"
+    }
+  },
+  "pattern": [
+    "IWI",
+    "IAI",
+    "III"
+  ],
+  "result": {
+    "item": "rats:ratlantis_boots"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": {
+      "item": "minecraft:chicken"
+    },
+    "F": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "CFF",
+    "FF "
+  ],
+  "result": {
+    "item": "rats:feathery_wing"
+  },
+  "show_notification": true
+}

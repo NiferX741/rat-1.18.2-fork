@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": {
+      "tag": "forge:storage_blocks/cheese"
+    },
+    "L": {
+      "item": "minecraft:lantern"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RLR",
+    "RCR"
+  ],
+  "result": {
+    "item": "rats:rat_attractor"
+  },
+  "show_notification": true
+}

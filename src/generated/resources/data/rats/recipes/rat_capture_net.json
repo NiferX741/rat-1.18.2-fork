@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": {
+      "item": "minecraft:cobweb"
+    },
+    "N": {
+      "tag": "forge:nuggets/iron"
+    },
+    "S": {
+      "item": "rats:rat_sack"
+    }
+  },
+  "pattern": [
+    "NCN",
+    "CSC",
+    "NCN"
+  ],
+  "result": {
+    "item": "rats:rat_capture_net"
+  },
+  "show_notification": true
+}

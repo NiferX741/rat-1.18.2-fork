@@ -1,0 +1,22 @@
+{
+  "type": "rats:dutchrat_ship",
+  "config": {
+    "start_pool": "rats:dutchrat_ship",
+    "size": 1
+  },
+  "biomes": "#rats:has_structure/dutchrat_ship",
+  "adapt_noise": false,
+  "spawn_overrides": {
+    "monster": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "rats:ghost_pirat",
+          "weight": 1,
+          "minCount": 1,
+          "maxCount": 1
+        }
+      ]
+    }
+  }
+}

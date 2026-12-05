@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:barrel"
+    },
+    "F": {
+      "tag": "minecraft:fishes"
+    }
+  },
+  "pattern": [
+    "FFF",
+    "FBF",
+    "FFF"
+  ],
+  "result": {
+    "item": "rats:fish_barrel"
+  },
+  "show_notification": true
+}
